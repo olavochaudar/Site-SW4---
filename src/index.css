@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Adicione esse código ao seu arquivo CSS */
+@keyframes marquee {
+  0% {
+    transform: translateX(100%); /* Início da animação à direita */
+  }
+  100% {
+    transform: translateX(-100%); /* Fim da animação à esquerda */
+  }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite; /* Ajuste a duração (20s) conforme necessário */
+}
